@@ -1,6 +1,6 @@
 # manumorante.com
 
-Personal portfolio and CV. Vite + React + React Router + Tailwind, deployed on Vercel.
+Personal portfolio. Vite + React + React Router + Tailwind, deployed on Vercel.
 English at `/`, Spanish at `/es` (`src/lib/lang.ts`); user-facing text needs both.
 
 ## Commands
