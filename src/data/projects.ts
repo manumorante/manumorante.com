@@ -36,7 +36,7 @@ export const projects: Project[] = [
       es: 'Un test fan y completamente científico. Todas las respuestas valen. El resultado es inevitable.',
     },
     tags: ['AI', 'Claude', 'Vanilla JS', 'CSS', 'Animation'],
-    url: 'https://should-i-play-zelda.vercel.app',
+    url: 'https://zelda.manumorante.com',
     repository: 'https://github.com/manumorante/should-i-play-zelda',
     featured: true,
   },
